@@ -10,7 +10,7 @@
 
 library(tidyverse)
 library(writexl)
-source(here::here("tests", "scripts", "LPA", "config.R"))
+source(here::here("scripts", "LPA", "config.R"))
 
 # --- Add output paths ---
 dmrichr_out <- list(

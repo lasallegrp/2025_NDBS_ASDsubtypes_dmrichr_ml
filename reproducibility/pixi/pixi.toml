@@ -138,6 +138,9 @@ bioconductor-gofuncr           = "*"
 r-matrixstats = "1.1.0.*"
 r-showtext = ">=0.9_7,<0.10"
 r-sysfonts = ">=0.8.9,<0.9"
+r-caret = ">=6.0_94,<7"
+r-randomforest = ">=4.7_1.1,<5"
+r-kernlab = ">=0.9_32,<0.10"
 
 [activation.env]
 PKG_CONFIG_PATH = "$CONDA_PREFIX/lib/pkgconfig:$CONDA_PREFIX/share/pkgconfig"

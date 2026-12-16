@@ -21,10 +21,10 @@
 # ============================================================
 
 # --- Project root ---
-PROJECT_ROOT="/quobyte/lasallegrp/projects/CHARGE/WGBS/2025_NDBS_ASDsubtypes_dmrichr_ml_George/tests"
+PROJECT_ROOT="/Users/alexi/Documents/github/2025_NDBS_ASDsubtypes_dmrichr_ml/tests"
 
 # --- Raw bismark CpG reports location # tests only contain chr22 ---
-BISMARK_RAW_DIR="/quobyte/lasallegrp/projects/CHARGE/WGBS/2025_NDBS_ASDsubtypes_dmrichr_ml_George/tests/data/processed/cytosine_reports"
+BISMARK_RAW_DIR="/Users/alexi/Documents/github/2025_NDBS_ASDsubtypes_dmrichr_ml/tests/data/processed/cytosine_reports"
 
 # --- File extension for bismark reports ---
 BISMARK_EXT="_merged_name_sorted.deduplicated.bismark.cov.gz.CpG_report.txt.gz"
