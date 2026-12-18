@@ -73,3 +73,4 @@ docs/
 *.pdf
 !manuscript_pdfs/*.pdf
 !tests/data
+!/tests/results/Machine_Learning
